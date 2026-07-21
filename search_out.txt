@@ -1,0 +1,6 @@
+820: if (activeTab === "details" && selectedRestaurant) {
+1414: activeTab === "details"
+1527: {activeTab === "details" && `${t("conciergeOpinion")} 📋`}
+1538: {activeTab === "details" && t("detailsSubtitle", { name: selectedRestaurant?.name || "un restaurant" })}
+2209: {activeTab === "details" && !selectedRestaurant && (
+2222: {activeTab === "details" && selectedRestaurant && (

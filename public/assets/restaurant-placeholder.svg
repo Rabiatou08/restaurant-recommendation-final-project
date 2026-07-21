@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Photo du restaurant à venir</title>
+  <desc id="desc">Illustration O’gust utilisée lorsqu’aucune photo vérifiée n’est disponible.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#231f1b"/>
+      <stop offset="1" stop-color="#563025"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#d4af37" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <circle cx="400" cy="230" r="210" fill="url(#glow)"/>
+  <circle cx="400" cy="220" r="105" fill="none" stroke="#d4af37" stroke-width="8"/>
+  <circle cx="400" cy="220" r="76" fill="none" stroke="#f6ead7" stroke-width="3" opacity=".8"/>
+  <path d="M310 116v215M292 116v70c0 22 36 22 36 0v-70M490 116v215M472 116c0 70 36 70 36 0" fill="none" stroke="#f6ead7" stroke-width="10" stroke-linecap="round"/>
+  <text x="400" y="392" fill="#fff" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700">O’gust</text>
+  <text x="400" y="430" fill="#d4af37" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="2">PHOTO VÉRIFIÉE À VENIR</text>
+</svg>
